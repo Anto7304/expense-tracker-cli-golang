@@ -1,0 +1,38 @@
+[
+ {
+  "id": 1,
+  "type": "Expense",
+  "amount": 5000,
+  "category": "food",
+  "description": "dinner",
+  "date": "2026-06-29",
+  "created_at": "2026-06-29T09:22:14.281958764+03:00"
+ },
+ {
+  "id": 2,
+  "type": "Expense",
+  "amount": 5000,
+  "category": "food",
+  "description": "dinner",
+  "date": "2026-06-29",
+  "created_at": "2026-06-29T09:22:39.8577354+03:00"
+ },
+ {
+  "id": 3,
+  "type": "Income",
+  "amount": 100000,
+  "category": "salary",
+  "description": "monthly",
+  "date": "2026-06-29",
+  "created_at": "2026-06-29T09:24:25.64723868+03:00"
+ },
+ {
+  "id": 4,
+  "type": "Expense",
+  "amount": 3000,
+  "category": "rent",
+  "description": "house",
+  "date": "2026-06-29",
+  "created_at": "2026-06-29T15:58:58.50060974+03:00"
+ }
+]
